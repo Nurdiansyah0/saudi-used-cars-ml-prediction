@@ -30,7 +30,7 @@ This project transforms a basic Jupyter notebook into an enterprise-level ML sys
 ## 🏗️ Project Structure
 
 ```
-Capstone_3/
+saudi-used-cars-ml-prediction/
 ├── src/                          # Source code
 │   ├── data/                     # Data engineering
 │   │   ├── data_loader.py       # Data loading utilities
@@ -81,8 +81,8 @@ Capstone_3/
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/Nurdiansyah0/Capstone_3.git
-cd Capstone_3
+git clone https://github.com/Nurdiansyah0/saudi-used-cars-ml-prediction.git
+cd saudi-used-cars-ml-prediction
 ```
 
 2. **Create virtual environment**
@@ -296,7 +296,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Nurdiansyah**
 
 - GitHub: [@Nurdiansyah0](https://github.com/Nurdiansyah0)
-- Project: [Capstone_3](https://github.com/Nurdiansyah0/Capstone_3)
+- Project: [saudi-used-cars-ml-prediction](https://github.com/Nurdiansyah0/saudi-used-cars-ml-prediction)
 
 ## 🙏 Acknowledgments
 
